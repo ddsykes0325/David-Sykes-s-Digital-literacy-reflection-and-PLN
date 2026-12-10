@@ -36,5 +36,5 @@ I currently work as a DevOps Engineer for a technology company and I developed a
 
 One of the first assignments that I completed was creating documentation on how to use Google Meet and Zoom right before the COVID-19 pandemic. The passion that I have for technical writing has lead me to the technical writing certificate at the University of Minnesota Twin Cities. 
 
-I was looking forward to taking WRIT 5562 to learn more about how technical writers use some many tools to get the job done. The technology that I was 100% looking forward to learn was Git/GitHub and Markdown which is widely used by Documentation engineers in the doc-as code positions.
+I was looking forward to taking WRIT 5562 to learn more about how technical writers use some many tools to get the job done. The technology that I was 100% looking forward to learn was Git/GitHub and Markdown which is widely used by Documentation engineers in the doc-as code positions. The technologies that I feel that I will use in the future are markdown, VScode and GitHub as I am looking to work as a Documentation engineer at a artificial intelligence company.
 
