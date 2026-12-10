@@ -113,3 +113,11 @@ Developing a strong Personal Learning Network will help me continue improving my
 
 ## Professional Development Action Plan
 To continue developing my digital literacy and technical communication skills, I have identified several professional development goals.
+## Short-Term Goals
+- Complete the Graduate Certificate in Technical Communication at the University of Minnesota.
+- Continue improving my Markdown, Git, GitHub, and Visual Studio Code skills.
+- Develop a professional technical writing portfolio on GitHub.
+- Complete Google's technical writing courses.
+- Join technical communication and documentation engineering communities.
+- Contribute documentation to an open-source software project.
+- Continue learning about digital accessibility and usability.
