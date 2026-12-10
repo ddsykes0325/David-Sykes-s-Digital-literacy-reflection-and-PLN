@@ -1,11 +1,11 @@
 # Digital Literacy Reflection and PLN
 
 ## Introduction
-My name is David Sykes and I am a student in the Technical writing certificate program at the University of Minnesota Twin Cities. 
+My name is David Sykes and I am a graduate student in the Technical writing certificate program at the University of Minnesota Twin Cities. 
 
-I have BS in CS from Concordia University and BS in HCI from the University of Wisconsin Milwaukee.
+I have BS in Computer Science from Concordia University and BS in Human-Computer Interaction from the University of Wisconsin Milwaukee.
 
-I am passionate about computer science, technical writing and software engineering.  I would like to combine all these fields to work as a Documentation engineer.
+I am passionate about computer science, technical writing, human-computer interaction and software engineering.  I would like to combine all these fields to work as a Documentation engineer.
 
 I am writing a digital literacy assignment for WRIT 5562 - **Writing with Digital Technologies** a course that I have taken in the Fall of 2026. 
 
