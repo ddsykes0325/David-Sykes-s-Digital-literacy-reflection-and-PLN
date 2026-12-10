@@ -39,3 +39,26 @@ I looked forward to taking WRIT 5662 because I wanted to learn more about the va
 The technologies that I believe will be most valuable in my future career are Markdown, Visual Studio Code, Git, and GitHub, as I aspire to work as a documentation engineer at an artificial intelligence company.
 
 I plan to leverage the knowledge and skills I gained throughout this course by continuing to develop my GitHub portfolio. I would also like to contribute to an open-source software project as a volunteer technical writer, helping create and maintain documentation while gaining practical experience in documentation engineering.
+
+## Personal Learning Network (PLN)
+As I continue to develop my skills in technical communication and software engineering, I plan to establish a Personal Learning Network (PLN) that supports my professional development and lifelong learning.
+
+My Personal Learning Network will include the following resources and professional communities:
+
+- GitHub
+
+- LinkedIn
+
+- Write the Docs
+
+- Microsoft Learn
+
+- Google Technical Writing Courses
+  
+- Open-source software communities
+
+- Artificial intelligence and documentation engineering communities
+
+Through these resources, I hope to connect with technical writers, documentation engineers, software engineers, and other technology professionals. I also plan to participate in professional discussions, contribute to open-source documentation, and stay informed about emerging technologies and industry best practices.
+
+Developing a strong Personal Learning Network will help me continue improving my digital literacy skills while working toward my long-term career goal of becoming a documentation engineer.
