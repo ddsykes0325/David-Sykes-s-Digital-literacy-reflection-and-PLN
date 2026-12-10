@@ -19,6 +19,10 @@ Below I have included some of the technologies that I have learned in the course
 - HTML5 and CSS3
 - DITA
 - LibreOffice
+
+## About Me
   
-I currently work as a DevOps Engineer for a technology company and I developed a passionate for technical writing after taking an elective course in technical writing in my computer science degree at Concordia University. I really enjoyed creating documents, websites and online help documentation that was easy to use. This passion for technical writing has lead me to the technical writing certificate at the University of Minnesota Twin Cities.
+I currently work as a DevOps Engineer for a technology company and I developed a passionate for technical writing after taking an elective course in technical writing in my computer science degree at Concordia University. I really enjoyed creating documents, websites and online help documentation that was easy to use. 
+
+One of the first assignments that I completed was creating documentation on how to use Google Meet and Zoom right before the COVID-19 pandemic. The passion that I have for technical writing has lead me to the technical writing certificate at the University of Minnesota Twin Cities.
 
