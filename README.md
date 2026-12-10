@@ -51,7 +51,14 @@ Being digitally literate also involves understanding accessibility, usability, i
 
 As technology continues to evolve, I believe that technical communicators must be willing to learn new tools and adapt to changing documentation practices. Continuous learning will be essential to remaining competitive in the technical communication and software engineering professions.
 
+## Docs-as-Code and Documentation Engineering
+One of the most valuable concepts I learned about during this course was docs-as-code. This methodology applies software development practices to the creation, management, and publication of technical documentation.
 
+Docs-as-code allows technical writers to use tools such as Markdown, Git, GitHub, and Visual Studio Code to develop and maintain documentation. These tools allow documentation teams to collaborate with software engineers, track changes, review contributions, and maintain different versions of technical content.
+
+As a DevOps engineer, I find this approach particularly interesting because it connects my professional experience with my interest in technical communication. Many of the practices used in software development, including version control, continuous integration, and continuous delivery, can also be applied to technical documentation.
+
+I would like to continue exploring how documentation can be integrated into automated software development and deployment pipelines. This knowledge will help me develop the technical skills necessary to pursue a career in documentation engineering
 
 
 ## Personal Learning Network (PLN)
