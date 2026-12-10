@@ -14,5 +14,6 @@ Below I have included some of the technologies that I have learned in the course
 - DITA
 - LibreOffice
   
-I currently work as a DevOps Engineer which I am looking to make a change into working as a Documentation Engineer 
+I currently work as a DevOps Engineer which I am looking to make a change into working as a Documentation Engineer which it is my goal and dream to 
+work at an artificial intelligence creating documentation for the software engineers and people that want to learn how to create software.
 
