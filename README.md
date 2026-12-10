@@ -28,7 +28,7 @@ Below I have included some of the technologies that I have learned in the course
 - DITA
 - LibreOffice
 
-## More About Me
+## About Me
   
 I currently work as a DevOps Engineer for a technology company and I developed a passionate for technical writing after taking an elective course in technical writing in my computer science degree at Concordia University. I really enjoyed creating documents, websites and online help documentation that was easy to use. 
 
