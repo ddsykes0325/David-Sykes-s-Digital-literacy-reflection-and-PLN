@@ -5,6 +5,11 @@
 
 # Digital Literacy Reflection and PLN
 
+Author: David D. Sykes
+Course: WRIT 5662 – Writing with Digital Technologies
+Institution: University of Minnesota Twin Cities
+Semester: Fall 2026
+
 ## Introduction
 My name is David Sykes and I am a graduate student in the graduate certificate program in technical communication at the University of Minnesota Twin Cities. 
 
