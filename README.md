@@ -82,6 +82,17 @@ I would like to continue developing my knowledge of the Web Content Accessibilit
 
 By combining my knowledge of human-computer interaction, software engineering, and technical communication, I hope to create documentation that improves the overall user experience.
 
+## Artifical Intelligence in Technical Communication
+Artificial intelligence is another emerging technology that I believe will have a significant impact on the technical communication profession.
+
+AI tools can assist technical writers with brainstorming, editing, summarizing information, generating outlines, and improving the clarity of technical content. However, technical communicators must also understand the limitations of these tools.
+
+AI-generated information should be reviewed for accuracy, accessibility, consistency, and relevance. Technical writers remain responsible for verifying information and ensuring that documentation meets the needs of its intended audience.
+
+As someone interested in working as a documentation engineer at an artificial intelligence company, I would like to learn more about documenting AI applications, application programming interfaces (APIs), machine learning technologies, and developer tools.
+
+I believe that combining artificial intelligence with technical communication and software engineering will provide opportunities for professional growth.
+
 
 ## Personal Learning Network (PLN)
 As I continue to develop my skills in technical communication and software engineering, I plan to establish a Personal Learning Network (PLN) that supports my professional development and lifelong learning.
