@@ -26,7 +26,7 @@ Below I have included some of the technologies that I have learned in the course
 - GIT and GITHub
 - HTML5 and CSS3
 - DITA
-- VSCode
+- Visual Studio Code
 - Artificial Intelligence for Writing
 - LibreOffice
 
