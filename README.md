@@ -60,6 +60,18 @@ As a DevOps engineer, I find this approach particularly interesting because it c
 
 I would like to continue exploring how documentation can be integrated into automated software development and deployment pipelines. This knowledge will help me develop the technical skills necessary to pursue a career in documentation engineering
 
+## Structured Authoring and Content Management
+Another important area of learning was structured authoring using XML, DITA, and Oxygen XML Editor.
+
+Structured authoring provides a way to organize technical information into reusable and consistent components. Instead of creating documentation as a single large document, technical communicators can develop individual topics that can be reused across multiple publications.
+
+DITA is particularly valuable because it supports topic-based authoring, content reuse, and the separation of content from presentation. These capabilities are important for organizations that maintain large amounts of technical documentation across different products and platforms.
+
+Learning about structured authoring has helped me appreciate the importance of consistency, information architecture, and content management in technical communication.
+
+Although I am particularly interested in Markdown and docs-as-code, I believe that understanding XML and DITA will make me a more versatile technical communicator.
+
+
 
 ## Personal Learning Network (PLN)
 As I continue to develop my skills in technical communication and software engineering, I plan to establish a Personal Learning Network (PLN) that supports my professional development and lifelong learning.
