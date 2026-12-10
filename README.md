@@ -140,4 +140,4 @@ By combining my educational background in computer science, human-computer inter
 
 Moving forward, I plan to use my Personal Learning Network to continue developing my technical skills, connect with industry professionals, contribute to open-source projects, and stay informed about emerging technologies.
 
-I believe that the knowledge and skills I gained throughout this course will provide a strong foundation for my continued academic and professional development.
+I believe the knowledge and skills I gained throughout this course will provide a strong foundation for my continued academic and professional development. Ultimately, my goal is to become a documentation engineer who bridges the gap between complex technologies and the individuals who use them.
