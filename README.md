@@ -6,7 +6,7 @@
 # Digital Literacy Reflection and PLN
 
 ## Introduction
-My name is David Sykes and I am a graduate student in the Technical writing certificate program at the University of Minnesota Twin Cities. 
+My name is David Sykes and I am a graduate student in the graduate certificate program in technical communication at the University of Minnesota Twin Cities. 
 
 I have BS in Computer Science from Concordia University and BS in Human-Computer Interaction from the University of Wisconsin Milwaukee.
 
