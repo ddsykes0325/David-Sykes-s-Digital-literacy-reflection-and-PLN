@@ -30,11 +30,12 @@ Below I have included some of the technologies that I have learned in the course
 
 ## About Me
   
-I currently work as a DevOps Engineer for a technology company and I developed a passionate for technical writing after taking an elective course in technical writing in my computer science degree at Concordia University. I really enjoyed creating documents, websites and online help documentation that was easy to use. 
+I currently work as a DevOps engineer for a technology company. I developed a passion for technical writing after taking an elective course in technical writing while pursuing my computer science degree at Concordia University Wisconsin. I enjoyed creating documents, websites, and online help documentation that were accessible, user-friendly, and easy to understand.
 
-One of the first assignments that I completed was creating documentation on how to use Google Meet and Zoom right before the COVID-19 pandemic. The passion that I have for technical writing has lead me to the technical writing certificate at the University of Minnesota Twin Cities. 
+One of the first assignments I completed involved creating documentation on how to use Google Meet and Zoom shortly before the COVID-19 pandemic. My passion for technical writing eventually led me to pursue the Graduate Certificate in Technical Communication at the University of Minnesota Twin Cities.
 
-I was looking forward to taking WRIT 5562 to learn more about how technical writers use some many tools to get the job done. The technology that I was 100% looking forward to learn was Git/GitHub and Markdown which is widely used by Documentation engineers in the doc-as code positions. The technologies that I feel that I will use in the future are markdown, VScode and GitHub as I am looking to work as a Documentation engineer at a artificial intelligence company.
+I looked forward to taking WRIT 5662 because I wanted to learn more about the various technologies and tools that technical writers use to create, manage, and publish documentation. I was particularly excited to learn Git, GitHub, and Markdown, which are widely used by documentation engineers who work in docs-as-code environments.
 
-I plan to leverage what I learned by continuing to add to my GitHub page by possible working on an opensource project that I can work with and help create documentation for free as a volunteer.
+The technologies that I believe will be most valuable in my future career are Markdown, Visual Studio Code, Git, and GitHub, as I aspire to work as a documentation engineer at an artificial intelligence company.
 
+I plan to leverage the knowledge and skills I gained throughout this course by continuing to develop my GitHub portfolio. I would also like to contribute to an open-source software project as a volunteer technical writer, helping create and maintain documentation while gaining practical experience in documentation engineering.
