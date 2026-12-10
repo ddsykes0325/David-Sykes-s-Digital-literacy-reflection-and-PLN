@@ -40,6 +40,20 @@ The technologies that I believe will be most valuable in my future career are Ma
 
 I plan to leverage the knowledge and skills I gained throughout this course by continuing to develop my GitHub portfolio. I would also like to contribute to an open-source software project as a volunteer technical writer, helping create and maintain documentation while gaining practical experience in documentation engineering.
 
+
+## My Understanding of Digital Literacy
+
+Before taking this course, I primarily associated digital literacy with the ability to use computers, software applications, and online resources effectively. However, my understanding of digital literacy has expanded to include the ability to create, evaluate, manage, and communicate information using various digital technologies.
+
+Digital literacy is especially important in technical communication because technical writers must understand both the technologies they document and the tools they use to communicate technical information to different audiences.
+
+Being digitally literate also involves understanding accessibility, usability, information organization, collaboration, and the responsible use of emerging technologies.
+
+As technology continues to evolve, I believe that technical communicators must be willing to learn new tools and adapt to changing documentation practices. Continuous learning will be essential to remaining competitive in the technical communication and software engineering professions.
+
+
+
+
 ## Personal Learning Network (PLN)
 As I continue to develop my skills in technical communication and software engineering, I plan to establish a Personal Learning Network (PLN) that supports my professional development and lifelong learning.
 
