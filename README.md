@@ -130,7 +130,7 @@ To continue developing my digital literacy and technical communication skills, I
 - Participate in technical communication conferences, workshops, and professional development opportunities.
 - Share my knowledge and experiences with other aspiring technical communicators.
 ## Conclusion
-Taking WRIT 5662 – Writing with Digital Technologies has been a valuable experience that has expanded my understanding of digital literacy and the technical communication profession.
+Taking **WRIT 5662 – Writing with Digital Technologies** has been a valuable experience that has expanded my understanding of digital literacy and the technical communication profession.
 
 Throughout the course, I learned about various technologies and methodologies that support the creation, management, and publication of technical documentation. I also gained a greater appreciation for structured authoring, docs-as-code, accessibility, version control, and artificial intelligence.
 
