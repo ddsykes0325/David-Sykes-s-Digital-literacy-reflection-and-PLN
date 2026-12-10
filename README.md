@@ -20,7 +20,7 @@ Below I have included some of the technologies that I have learned in the course
 - XML
 - Doc as Code
 - Markdown
-- OxygenXML
+- OxygenXML IDE
 - GIT and GITHub
 - HTML5 and CSS3
 - DITA
