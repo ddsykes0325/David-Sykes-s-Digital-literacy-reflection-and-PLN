@@ -110,3 +110,6 @@ My Personal Learning Network will include the following resources and profession
 Through these resources, I hope to connect with technical writers, documentation engineers, software engineers, and other technology professionals. I also plan to participate in professional discussions, contribute to open-source documentation, and stay informed about emerging technologies and industry best practices.
 
 Developing a strong Personal Learning Network will help me continue improving my digital literacy skills while working toward my long-term career goal of becoming a documentation engineer.
+
+## Professional Development Action Plan
+To continue developing my digital literacy and technical communication skills, I have identified several professional development goals.
