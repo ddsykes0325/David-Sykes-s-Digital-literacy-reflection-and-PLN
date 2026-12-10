@@ -2,7 +2,7 @@
 
 ## Introduction
 My name is David Sykes and I am a student in the Technical writing certificate program at the University of Minnesota Twin Cities.
-I am writing a digital literacy assignment for WRIT 5562 **Writing with Digital Technologies** a course that I have taken in the Fall of 2026. 
+I am writing a digital literacy assignment for WRIT 5562 - **Writing with Digital Technologies** a course that I have taken in the Fall of 2026. 
 Below I have included some of the technologies that I have learned in the course.
 
 ## Technologies learned in WRIT 5562
