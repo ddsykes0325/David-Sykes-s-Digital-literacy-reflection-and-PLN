@@ -46,17 +46,11 @@ As I continue to develop my skills in technical communication and software engin
 My Personal Learning Network will include the following resources and professional communities:
 
 - GitHub
-
 - LinkedIn
-
 - Write the Docs
-
 - Microsoft Learn
-
 - Google Technical Writing Courses
-  
 - Open-source software communities
-
 - Artificial intelligence and documentation engineering communities
 
 Through these resources, I hope to connect with technical writers, documentation engineers, software engineers, and other technology professionals. I also plan to participate in professional discussions, contribute to open-source documentation, and stay informed about emerging technologies and industry best practices.
