@@ -122,17 +122,11 @@ To continue developing my digital literacy and technical communication skills, I
 - Contribute documentation to an open-source software project.
 - Continue learning about digital accessibility and usability.
 ## Long Term Goals
-Pursue a career as a documentation engineer or developer-focused technical writer.
-
-Develop expertise in API documentation and developer documentation.
-
-Learn how to integrate technical documentation into CI/CD pipelines.
-
-Develop technical documentation for artificial intelligence and cloud computing technologies.
-
-Continue expanding my knowledge of computer science and software engineering.
-
-Participate in technical communication conferences, workshops, and professional development opportunities.
-
-Share my knowledge and experiences with other aspiring technical communicators.
+- Pursue a career as a documentation engineer or developer-focused technical writer.
+- Develop expertise in API documentation and developer documentation.
+- Learn how to integrate technical documentation into CI/CD pipelines.
+- Develop technical documentation for artificial intelligence and cloud computing technologies.
+- Continue expanding my knowledge of computer science and software engineering.
+- Participate in technical communication conferences, workshops, and professional development opportunities.
+- Share my knowledge and experiences with other aspiring technical communicators.
 
