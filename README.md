@@ -1,4 +1,4 @@
-<img width="738" height="414" alt="images" src="https://github.com/user-attachments/assets/76a3f8ba-6b1a-488a-8b54-5ca78057d5e2" />
+<img width="600" height="414" alt="images" src="https://github.com/user-attachments/assets/76a3f8ba-6b1a-488a-8b54-5ca78057d5e2" />
 
 
 # Digital Literacy Reflection and PLN
