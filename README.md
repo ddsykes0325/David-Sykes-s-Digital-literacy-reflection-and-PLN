@@ -71,6 +71,16 @@ Learning about structured authoring has helped me appreciate the importance of c
 
 Although I am particularly interested in Markdown and docs-as-code, I believe that understanding XML and DITA will make me a more versatile technical communicator.
 
+## Accessibility and User-Centered Documentation
+My educational background in human-computer interaction has influenced my interest in creating accessible and user-centered technical documentation.
+
+Technical documentation should not only provide accurate information but also be organized and presented in a way that meets the needs of its intended audience.
+
+Through my coursework, I have developed a greater appreciation for accessibility considerations, including descriptive alternative text for images, meaningful hyperlinks, appropriate heading structures, readable typography, and clear instructions.
+
+I would like to continue developing my knowledge of the Web Content Accessibility Guidelines (WCAG) and how they can be applied to websites, software documentation, and online help systems.
+
+By combining my knowledge of human-computer interaction, software engineering, and technical communication, I hope to create documentation that improves the overall user experience.
 
 
 ## Personal Learning Network (PLN)
