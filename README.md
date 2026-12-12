@@ -144,13 +144,6 @@ graph TD
 *Figure 1. My Personal Learning Network for continued
 professional development in technical communication.*
 
-
-
-
-
-
-
-
 ## Professional Development Action Plan
 To continue developing my digital literacy and technical communication skills, I have identified several professional development goals.
 ## Short-Term Goals
