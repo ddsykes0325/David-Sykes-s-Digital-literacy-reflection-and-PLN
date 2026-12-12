@@ -119,6 +119,38 @@ Through these resources, I hope to connect with technical writers, documentation
 
 Developing a strong Personal Learning Network will help me continue improving my digital literacy skills while working toward my long-term career goal of becoming a documentation engineer.
 
+
+## Personal Learning Network (PLN)
+
+```mermaid
+graph TD
+    A["David Sykes - Personal Learning Network"]
+    A --> B["Professional Networking"]
+    A --> C["Open-Source Collaboration"]
+    A --> D["Technical Writing Communities"]
+    A --> E["Professional Development"]
+    A --> F["Emerging Technologies"]
+
+    B --> G["LinkedIn"]
+    C --> H["GitHub"]
+    C --> I["Open-Source Projects"]
+    D --> J["Write the Docs"]
+    E --> K["Microsoft Learn"]
+    E --> L["Google Technical Writing Courses"]
+    F --> M["Artificial Intelligence"]
+    F --> N["Documentation Engineering"]
+```
+
+*Figure 1. My Personal Learning Network for continued
+professional development in technical communication.*
+
+
+
+
+
+
+
+
 ## Professional Development Action Plan
 To continue developing my digital literacy and technical communication skills, I have identified several professional development goals.
 ## Short-Term Goals
