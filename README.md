@@ -20,11 +20,11 @@ I have BS in Computer Science from Concordia University and BS in Human-Computer
 
 I am passionate about computer science, technical writing, human-computer interaction and software engineering.  I would like to combine all these fields to work as a Documentation engineer for a technology company.
 
-I am writing a digital literacy assignment for WRIT 5562 - **Writing with Digital Technologies** a course that I have taken in the Fall of 2026. 
+I am writing a digital literacy assignment for WRIT 5662 - **Writing with Digital Technologies** a course that I have taken in the Fall of 2026. 
 
 Below I have included some of the technologies that I have learned in the course.
 
-## Technologies learned in WRIT 5562
+## Technologies learned in WRIT 5662
 - XML
 - Doc as Code
 - Markdown
