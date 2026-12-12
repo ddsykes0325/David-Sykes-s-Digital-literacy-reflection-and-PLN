@@ -26,10 +26,10 @@ Below I have included some of the technologies that I have learned in the course
 
 ## Technologies learned in WRIT 5662
 - XML
-- Doc as Code
+- Doc-as-Code
 - Markdown
 - OxygenXML IDE
-- GIT and GITHub
+- GIT and GitHub
 - HTML5 and CSS3
 - DITA
 - Visual Studio Code
